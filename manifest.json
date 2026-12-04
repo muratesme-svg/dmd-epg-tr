@@ -1,0 +1,894 @@
+{
+ "surum": 1,
+ "uretim": "2026-12-04T12:45:34.698197Z",
+ "kategoriler": {
+  "tr/ haber kanallari": {
+   "dosya": "tr-haber-kanallari-hp51sm.xml.gz",
+   "kanal": 22,
+   "program": 1498,
+   "bayt": 15166
+  },
+  "wd/ world live /news": {
+   "dosya": "wd-world-live-news-sh2y4a.xml.gz",
+   "kanal": 60,
+   "program": 4523,
+   "bayt": 47270
+  },
+  "tr/ turkiye karasal": {
+   "dosya": "tr-turkiye-karasal-q3ehb9.xml.gz",
+   "kanal": 15,
+   "program": 1112,
+   "bayt": 13044
+  },
+  "turkiye legal tv": {
+   "dosya": "turkiye-legal-tv-z2w8lq.xml.gz",
+   "kanal": 42,
+   "program": 2374,
+   "bayt": 27143
+  },
+  "tr/ borsa kanallari": {
+   "dosya": "tr-borsa-kanallari-uxmyur.xml.gz",
+   "kanal": 2,
+   "program": 179,
+   "bayt": 2258
+  },
+  "surinam legal tv": {
+   "dosya": "surinam-legal-tv-5bevzc.xml.gz",
+   "kanal": 99,
+   "program": 6672,
+   "bayt": 84498
+  },
+  "tr/ belgesel kanallari": {
+   "dosya": "tr-belgesel-kanallari-8eatw1.xml.gz",
+   "kanal": 23,
+   "program": 1856,
+   "bayt": 26672
+  },
+  "tr/ bein spor [vip]": {
+   "dosya": "tr-bein-spor-vip-gu496s.xml.gz",
+   "kanal": 15,
+   "program": 609,
+   "bayt": 5093
+  },
+  "tr/ bein spor [yedek]": {
+   "dosya": "tr-bein-spor-yedek-lt6dkz.xml.gz",
+   "kanal": 9,
+   "program": 357,
+   "bayt": 3802
+  },
+  "tr/ cocuk kanallari": {
+   "dosya": "tr-cocuk-kanallari-dbd6nh.xml.gz",
+   "kanal": 12,
+   "program": 3130,
+   "bayt": 29123
+  },
+  "tr/ dini kanallar": {
+   "dosya": "tr-dini-kanallar-nk8cgt.xml.gz",
+   "kanal": 7,
+   "program": 459,
+   "bayt": 5503
+  },
+  "ae/ united arab emirates": {
+   "dosya": "ae-united-arab-emirates-g4auw.xml.gz",
+   "kanal": 156,
+   "program": 9490,
+   "bayt": 87878
+  },
+  "avustralya legal tv": {
+   "dosya": "avustralya-legal-tv-i669c5.xml.gz",
+   "kanal": 32,
+   "program": 2043,
+   "bayt": 27399
+  },
+  "uk/ united kingdom": {
+   "dosya": "uk-united-kingdom-xmz8b9.xml.gz",
+   "kanal": 155,
+   "program": 10981,
+   "bayt": 162113
+  },
+  "wc/ world channel": {
+   "dosya": "wc-world-channel-2cq4zc.xml.gz",
+   "kanal": 533,
+   "program": 38717,
+   "bayt": 596833
+  },
+  "katar legal tv": {
+   "dosya": "katar-legal-tv-udbwu2.xml.gz",
+   "kanal": 7,
+   "program": 488,
+   "bayt": 6110
+  },
+  "slovakya legal tv": {
+   "dosya": "slovakya-legal-tv-vqn11z.xml.gz",
+   "kanal": 30,
+   "program": 3336,
+   "bayt": 47283
+  },
+  "japonya legal tv": {
+   "dosya": "japonya-legal-tv-wiyvop.xml.gz",
+   "kanal": 2,
+   "program": 262,
+   "bayt": 2312
+  },
+  "trinidad tobago legal tv": {
+   "dosya": "trinidad-tobago-legal-tv-kzyy5k.xml.gz",
+   "kanal": 113,
+   "program": 10497,
+   "bayt": 139873
+  },
+  "amerika legal tv": {
+   "dosya": "amerika-legal-tv-2m1krn.xml.gz",
+   "kanal": 417,
+   "program": 28633,
+   "bayt": 356001
+  },
+  "kanada legal tv": {
+   "dosya": "kanada-legal-tv-z21j0j.xml.gz",
+   "kanal": 84,
+   "program": 5358,
+   "bayt": 63059
+  },
+  "yeni zelanda legal tv": {
+   "dosya": "yeni-zelanda-legal-tv-k8fvzr.xml.gz",
+   "kanal": 27,
+   "program": 1900,
+   "bayt": 27836
+  },
+  "rusya legal tv": {
+   "dosya": "rusya-legal-tv-vizk7l.xml.gz",
+   "kanal": 24,
+   "program": 3186,
+   "bayt": 32049
+  },
+  "wd/ world live /movies": {
+   "dosya": "wd-world-live-movies-grr7ca.xml.gz",
+   "kanal": 61,
+   "program": 1879,
+   "bayt": 40818
+  },
+  "endonezya legal tv": {
+   "dosya": "endonezya-legal-tv-u2egpe.xml.gz",
+   "kanal": 4,
+   "program": 326,
+   "bayt": 4580
+  },
+  "wd/ world live /kids": {
+   "dosya": "wd-world-live-kids-sh13o4.xml.gz",
+   "kanal": 37,
+   "program": 6447,
+   "bayt": 74932
+  },
+  "in/ india": {
+   "dosya": "in-india-qeia01.xml.gz",
+   "kanal": 104,
+   "program": 7463,
+   "bayt": 75726
+  },
+  "arjantin legal tv": {
+   "dosya": "arjantin-legal-tv-iihhee.xml.gz",
+   "kanal": 4,
+   "program": 210,
+   "bayt": 2586
+  },
+  "hindistan legal tv": {
+   "dosya": "hindistan-legal-tv-zie0eh.xml.gz",
+   "kanal": 316,
+   "program": 22594,
+   "bayt": 226101
+  },
+  "honduras legal tv": {
+   "dosya": "honduras-legal-tv-w8dq0t.xml.gz",
+   "kanal": 3,
+   "program": 147,
+   "bayt": 1963
+  },
+  "eu/ live sports legal": {
+   "dosya": "eu-live-sports-legal-ao7nyj.xml.gz",
+   "kanal": 53,
+   "program": 2306,
+   "bayt": 41035
+  },
+  "tr/ ulusal tv [hd] [vip]": {
+   "dosya": "tr-ulusal-tv-hd-vip-nrcrf2.xml.gz",
+   "kanal": 17,
+   "program": 707,
+   "bayt": 8982
+  },
+  "tr/ ulusal tv [fhd] [vip]": {
+   "dosya": "tr-ulusal-tv-fhd-vip-okrrtw.xml.gz",
+   "kanal": 8,
+   "program": 201,
+   "bayt": 3219
+  },
+  "tr/ hevc plus [4k]": {
+   "dosya": "tr-hevc-plus-4k-css2h6.xml.gz",
+   "kanal": 26,
+   "program": 1156,
+   "bayt": 14839
+  },
+  "saint lucia legal tv": {
+   "dosya": "saint-lucia-legal-tv-49x3ti.xml.gz",
+   "kanal": 105,
+   "program": 6631,
+   "bayt": 89463
+  },
+  "tr/ yerel spor [vip]": {
+   "dosya": "tr-yerel-spor-vip-z2vrfh.xml.gz",
+   "kanal": 7,
+   "program": 640,
+   "bayt": 7105
+  },
+  "tr/ tabii spor [vip]": {
+   "dosya": "tr-tabii-spor-vip-ehzeb9.xml.gz",
+   "kanal": 1,
+   "program": 24,
+   "bayt": 733
+  },
+  "tr/ tabii spor [yedek]": {
+   "dosya": "tr-tabii-spor-yedek-dcjw6s.xml.gz",
+   "kanal": 1,
+   "program": 24,
+   "bayt": 735
+  },
+  "wd/ world live /sports": {
+   "dosya": "wd-world-live-sports-jmggfa.xml.gz",
+   "kanal": 7,
+   "program": 363,
+   "bayt": 5878
+  },
+  "tr/ s-sport [vip]": {
+   "dosya": "tr-s-sport-vip-q1ako6.xml.gz",
+   "kanal": 1,
+   "program": 37,
+   "bayt": 650
+  },
+  "wd/ world live /documentary": {
+   "dosya": "wd-world-live-documentary-2j1icm.xml.gz",
+   "kanal": 26,
+   "program": 1744,
+   "bayt": 25591
+  },
+  "bg/ bulgaria": {
+   "dosya": "bg-bulgaria-22piwd.xml.gz",
+   "kanal": 46,
+   "program": 3130,
+   "bayt": 68936
+  },
+  "bg/ bulgaria vip": {
+   "dosya": "bg-bulgaria-vip-h9blmy.xml.gz",
+   "kanal": 42,
+   "program": 2903,
+   "bayt": 64814
+  },
+  "fr/ france vip": {
+   "dosya": "fr-france-vip-uc2r4l.xml.gz",
+   "kanal": 57,
+   "program": 5173,
+   "bayt": 80111
+  },
+  "tr/ tivibu spor [vip]": {
+   "dosya": "tr-tivibu-spor-vip-xehmfl.xml.gz",
+   "kanal": 5,
+   "program": 119,
+   "bayt": 1936
+  },
+  "umman legal tv": {
+   "dosya": "umman-legal-tv-snek2v.xml.gz",
+   "kanal": 102,
+   "program": 7358,
+   "bayt": 96007
+  },
+  "isvicre legal tv": {
+   "dosya": "isvicre-legal-tv-ypldc.xml.gz",
+   "kanal": 6,
+   "program": 363,
+   "bayt": 5027
+  },
+  "italya legal tv": {
+   "dosya": "italya-legal-tv-ymxbmz.xml.gz",
+   "kanal": 49,
+   "program": 3876,
+   "bayt": 52771
+  },
+  "bosna hersek legal tv": {
+   "dosya": "bosna-hersek-legal-tv-o4qd26.xml.gz",
+   "kanal": 2,
+   "program": 64,
+   "bayt": 891
+  },
+  "venezuela legal tv": {
+   "dosya": "venezuela-legal-tv-hdc5dc.xml.gz",
+   "kanal": 5,
+   "program": 390,
+   "bayt": 4844
+  },
+  "karadag legal tv": {
+   "dosya": "karadag-legal-tv-1v01r8.xml.gz",
+   "kanal": 1,
+   "program": 14,
+   "bayt": 266
+  },
+  "bih bosnia hercegovina": {
+   "dosya": "bih-bosnia-hercegovina-ke24is.xml.gz",
+   "kanal": 8,
+   "program": 566,
+   "bayt": 9538
+  },
+  "de/ sky sport": {
+   "dosya": "de-sky-sport-uchjmr.xml.gz",
+   "kanal": 28,
+   "program": 646,
+   "bayt": 7953
+  },
+  "fr/ france": {
+   "dosya": "fr-france-wiqeig.xml.gz",
+   "kanal": 9,
+   "program": 1061,
+   "bayt": 11807
+  },
+  "fransa legal tv": {
+   "dosya": "fransa-legal-tv-h2vkgy.xml.gz",
+   "kanal": 72,
+   "program": 7605,
+   "bayt": 75085
+  },
+  "monako legal tv": {
+   "dosya": "monako-legal-tv-xz7sfk.xml.gz",
+   "kanal": 1,
+   "program": 83,
+   "bayt": 2004
+  },
+  "eu/ web tv channel": {
+   "dosya": "eu-web-tv-channel-o5sqk2.xml.gz",
+   "kanal": 260,
+   "program": 16645,
+   "bayt": 214311
+  },
+  "de/ sky entertainment": {
+   "dosya": "de-sky-entertainment-bes6nr.xml.gz",
+   "kanal": 17,
+   "program": 910,
+   "bayt": 15603
+  },
+  "eu world cup nations": {
+   "dosya": "eu-world-cup-nations-e3ni6k.xml.gz",
+   "kanal": 22,
+   "program": 2002,
+   "bayt": 34737
+  },
+  "diğer": {
+   "dosya": "diger-13f1af.xml.gz",
+   "kanal": 19,
+   "program": 1583,
+   "bayt": 30218
+  },
+  "de/ musik": {
+   "dosya": "de-musik-n2g5rv.xml.gz",
+   "kanal": 7,
+   "program": 282,
+   "bayt": 5892
+  },
+  "almanya legal tv": {
+   "dosya": "almanya-legal-tv-e32l82.xml.gz",
+   "kanal": 83,
+   "program": 6169,
+   "bayt": 95575
+  },
+  "romanya legal tv": {
+   "dosya": "romanya-legal-tv-gdk0p0.xml.gz",
+   "kanal": 27,
+   "program": 1389,
+   "bayt": 26194
+  },
+  "moldova legal tv": {
+   "dosya": "moldova-legal-tv-1mhull.xml.gz",
+   "kanal": 4,
+   "program": 376,
+   "bayt": 4670
+  },
+  "vietnam legal tv": {
+   "dosya": "vietnam-legal-tv-k8q1dd.xml.gz",
+   "kanal": 5,
+   "program": 224,
+   "bayt": 7472
+  },
+  "sili legal tv": {
+   "dosya": "sili-legal-tv-d0yom.xml.gz",
+   "kanal": 1,
+   "program": 32,
+   "bayt": 565
+  },
+  "tayland legal tv": {
+   "dosya": "tayland-legal-tv-yqlp0y.xml.gz",
+   "kanal": 17,
+   "program": 1433,
+   "bayt": 30377
+  },
+  "de/ kinder": {
+   "dosya": "de-kinder-3o0clv.xml.gz",
+   "kanal": 14,
+   "program": 2072,
+   "bayt": 25746
+  },
+  "be/ belgium": {
+   "dosya": "be-belgium-3ko07j.xml.gz",
+   "kanal": 2,
+   "program": 174,
+   "bayt": 3038
+  },
+  "belcika legal tv": {
+   "dosya": "belcika-legal-tv-m2981w.xml.gz",
+   "kanal": 5,
+   "program": 557,
+   "bayt": 7797
+  },
+  "danimarka legal tv": {
+   "dosya": "danimarka-legal-tv-jcpmgd.xml.gz",
+   "kanal": 50,
+   "program": 3816,
+   "bayt": 45832
+  },
+  "isvec legal tv": {
+   "dosya": "isvec-legal-tv-fxein.xml.gz",
+   "kanal": 55,
+   "program": 4017,
+   "bayt": 49717
+  },
+  "de/ regional": {
+   "dosya": "de-regional-5nfv3l.xml.gz",
+   "kanal": 19,
+   "program": 1425,
+   "bayt": 29726
+  },
+  "ermenistan legal tv": {
+   "dosya": "ermenistan-legal-tv-w3pqwr.xml.gz",
+   "kanal": 1,
+   "program": 83,
+   "bayt": 1649
+  },
+  "it/ italia live": {
+   "dosya": "it-italia-live-7xsc82.xml.gz",
+   "kanal": 13,
+   "program": 1268,
+   "bayt": 19757
+  },
+  "portekiz legal tv": {
+   "dosya": "portekiz-legal-tv-ey5h69.xml.gz",
+   "kanal": 14,
+   "program": 822,
+   "bayt": 16848
+  },
+  "birlesik arap emirlikleri legal tv": {
+   "dosya": "birlesik-arap-emirlikleri-legal-tv-jkj431.xml.gz",
+   "kanal": 17,
+   "program": 1222,
+   "bayt": 12508
+  },
+  "polonya legal tv": {
+   "dosya": "polonya-legal-tv-97fxo5.xml.gz",
+   "kanal": 60,
+   "program": 4339,
+   "bayt": 69863
+  },
+  "iran legal tv": {
+   "dosya": "iran-legal-tv-nlfgoj.xml.gz",
+   "kanal": 7,
+   "program": 359,
+   "bayt": 5820
+  },
+  "suudi arabistan legal tv": {
+   "dosya": "suudi-arabistan-legal-tv-throcs.xml.gz",
+   "kanal": 11,
+   "program": 985,
+   "bayt": 12864
+  },
+  "misir legal tv": {
+   "dosya": "misir-legal-tv-j2lasp.xml.gz",
+   "kanal": 7,
+   "program": 463,
+   "bayt": 5911
+  },
+  "sudan legal tv": {
+   "dosya": "sudan-legal-tv-musyoq.xml.gz",
+   "kanal": 1,
+   "program": 46,
+   "bayt": 600
+  },
+  "fas legal tv": {
+   "dosya": "fas-legal-tv-gb65qp.xml.gz",
+   "kanal": 1,
+   "program": 106,
+   "bayt": 1215
+  },
+  "irak legal tv": {
+   "dosya": "irak-legal-tv-xcfd1y.xml.gz",
+   "kanal": 7,
+   "program": 417,
+   "bayt": 3608
+  },
+  "bahreyn legal tv": {
+   "dosya": "bahreyn-legal-tv-jws9tk.xml.gz",
+   "kanal": 2,
+   "program": 200,
+   "bayt": 1953
+  },
+  "lubnan legal tv": {
+   "dosya": "lubnan-legal-tv-pnjxvr.xml.gz",
+   "kanal": 6,
+   "program": 351,
+   "bayt": 4291
+  },
+  "urdun legal tv": {
+   "dosya": "urdun-legal-tv-u35j6x.xml.gz",
+   "kanal": 3,
+   "program": 100,
+   "bayt": 1183
+  },
+  "kr/ kurdish": {
+   "dosya": "kr-kurdish-b79sui.xml.gz",
+   "kanal": 7,
+   "program": 379,
+   "bayt": 2767
+  },
+  "filistin legal tv": {
+   "dosya": "filistin-legal-tv-n28kg3.xml.gz",
+   "kanal": 3,
+   "program": 212,
+   "bayt": 2670
+  },
+  "libya legal tv": {
+   "dosya": "libya-legal-tv-wlkr98.xml.gz",
+   "kanal": 1,
+   "program": 63,
+   "bayt": 864
+  },
+  "suriye legal tv": {
+   "dosya": "suriye-legal-tv-vn341w.xml.gz",
+   "kanal": 3,
+   "program": 161,
+   "bayt": 1819
+  },
+  "yemen legal tv": {
+   "dosya": "yemen-legal-tv-lp4of3.xml.gz",
+   "kanal": 1,
+   "program": 20,
+   "bayt": 394
+  },
+  "bolivya legal tv": {
+   "dosya": "bolivya-legal-tv-vjkhkl.xml.gz",
+   "kanal": 3,
+   "program": 292,
+   "bayt": 3218
+  },
+  "usa/ united states": {
+   "dosya": "usa-united-states-mg7uej.xml.gz",
+   "kanal": 3,
+   "program": 220,
+   "bayt": 3152
+  },
+  "es | spain": {
+   "dosya": "es-spain-i0y5cj.xml.gz",
+   "kanal": 5,
+   "program": 258,
+   "bayt": 4859
+  },
+  "ispanya legal tv": {
+   "dosya": "ispanya-legal-tv-oy7826.xml.gz",
+   "kanal": 49,
+   "program": 3311,
+   "bayt": 45043
+  },
+  "belarus legal tv": {
+   "dosya": "belarus-legal-tv-exqjgx.xml.gz",
+   "kanal": 3,
+   "program": 608,
+   "bayt": 5834
+  },
+  "finlandiya legal tv": {
+   "dosya": "finlandiya-legal-tv-u3l4vi.xml.gz",
+   "kanal": 23,
+   "program": 1457,
+   "bayt": 25908
+  },
+  "ukrayna legal tv": {
+   "dosya": "ukrayna-legal-tv-mbi7sy.xml.gz",
+   "kanal": 6,
+   "program": 557,
+   "bayt": 20213
+  },
+  "guyana legal tv": {
+   "dosya": "guyana-legal-tv-lb82rk.xml.gz",
+   "kanal": 7,
+   "program": 509,
+   "bayt": 7050
+  },
+  "kambocya legal tv": {
+   "dosya": "kambocya-legal-tv-dfcm1u.xml.gz",
+   "kanal": 1,
+   "program": 82,
+   "bayt": 2551
+  },
+  "estonya legal tv": {
+   "dosya": "estonya-legal-tv-sdktr0.xml.gz",
+   "kanal": 5,
+   "program": 166,
+   "bayt": 2850
+  },
+  "cekya legal tv": {
+   "dosya": "cekya-legal-tv-4eqbp4.xml.gz",
+   "kanal": 13,
+   "program": 752,
+   "bayt": 13989
+  },
+  "yunanistan legal tv": {
+   "dosya": "yunanistan-legal-tv-82qpv5.xml.gz",
+   "kanal": 12,
+   "program": 539,
+   "bayt": 9530
+  },
+  "ozbekistan legal tv": {
+   "dosya": "ozbekistan-legal-tv-7s58a7.xml.gz",
+   "kanal": 2,
+   "program": 220,
+   "bayt": 3650
+  },
+  "singapur legal tv": {
+   "dosya": "singapur-legal-tv-ira4su.xml.gz",
+   "kanal": 2,
+   "program": 133,
+   "bayt": 1873
+  },
+  "brezilya legal tv": {
+   "dosya": "brezilya-legal-tv-qz1qxl.xml.gz",
+   "kanal": 25,
+   "program": 2031,
+   "bayt": 27070
+  },
+  "meksika legal tv": {
+   "dosya": "meksika-legal-tv-1yz6kq.xml.gz",
+   "kanal": 40,
+   "program": 3141,
+   "bayt": 39567
+  },
+  "tr/ 7/24 yabanci dizi": {
+   "dosya": "tr-7-24-yabanci-dizi-h31ll8.xml.gz",
+   "kanal": 1,
+   "program": 59,
+   "bayt": 562
+  },
+  "norvec legal tv": {
+   "dosya": "norvec-legal-tv-himkzq.xml.gz",
+   "kanal": 44,
+   "program": 3132,
+   "bayt": 34646
+  },
+  "hollanda legal tv": {
+   "dosya": "hollanda-legal-tv-8ujf94.xml.gz",
+   "kanal": 24,
+   "program": 2733,
+   "bayt": 32170
+  },
+  "de/ dazn sport": {
+   "dosya": "de-dazn-sport-eyuvsn.xml.gz",
+   "kanal": 4,
+   "program": 138,
+   "bayt": 2221
+  },
+  "luksemburg legal tv": {
+   "dosya": "luksemburg-legal-tv-p5f0aw.xml.gz",
+   "kanal": 5,
+   "program": 268,
+   "bayt": 4189
+  },
+  "ruanda legal tv": {
+   "dosya": "ruanda-legal-tv-qnbrb0.xml.gz",
+   "kanal": 1,
+   "program": 52,
+   "bayt": 1239
+  },
+  "bulgaristan legal tv": {
+   "dosya": "bulgaristan-legal-tv-st29ch.xml.gz",
+   "kanal": 1,
+   "program": 13,
+   "bayt": 460
+  },
+  "avusturya legal tv": {
+   "dosya": "avusturya-legal-tv-fcsmkj.xml.gz",
+   "kanal": 8,
+   "program": 704,
+   "bayt": 12986
+  },
+  "cn | china": {
+   "dosya": "cn-china-vocfku.xml.gz",
+   "kanal": 4,
+   "program": 312,
+   "bayt": 4407
+  },
+  "cin legal tv": {
+   "dosya": "cin-legal-tv-1i2uox.xml.gz",
+   "kanal": 4,
+   "program": 312,
+   "bayt": 5469
+  },
+  "nl/ netherlands live": {
+   "dosya": "nl-netherlands-live-a6vl4b.xml.gz",
+   "kanal": 5,
+   "program": 594,
+   "bayt": 8412
+  },
+  "az azerbaycan": {
+   "dosya": "az-azerbaycan-u6y28z.xml.gz",
+   "kanal": 1,
+   "program": 103,
+   "bayt": 917
+  },
+  "bahamalar legal tv": {
+   "dosya": "bahamalar-legal-tv-q430zc.xml.gz",
+   "kanal": 1,
+   "program": 103,
+   "bayt": 972
+  },
+  "de/ deutschland": {
+   "dosya": "de-deutschland-mml7zl.xml.gz",
+   "kanal": 26,
+   "program": 1694,
+   "bayt": 34672
+  },
+  "guney kore legal tv": {
+   "dosya": "guney-kore-legal-tv-49dcw6.xml.gz",
+   "kanal": 10,
+   "program": 706,
+   "bayt": 15208
+  },
+  "etiyopya legal tv": {
+   "dosya": "etiyopya-legal-tv-mom0ch.xml.gz",
+   "kanal": 1,
+   "program": 78,
+   "bayt": 2723
+  },
+  "mogolistan legal tv": {
+   "dosya": "mogolistan-legal-tv-kwcdw4.xml.gz",
+   "kanal": 26,
+   "program": 1114,
+   "bayt": 17985
+  },
+  "uganda legal tv": {
+   "dosya": "uganda-legal-tv-5em231.xml.gz",
+   "kanal": 2,
+   "program": 148,
+   "bayt": 2541
+  },
+  "hirvatistan legal tv": {
+   "dosya": "hirvatistan-legal-tv-gai0ju.xml.gz",
+   "kanal": 6,
+   "program": 356,
+   "bayt": 4620
+  },
+  "gana legal tv": {
+   "dosya": "gana-legal-tv-82p3j0.xml.gz",
+   "kanal": 1,
+   "program": 67,
+   "bayt": 1026
+  },
+  "pakistan legal tv": {
+   "dosya": "pakistan-legal-tv-u0oqj0.xml.gz",
+   "kanal": 1,
+   "program": 173,
+   "bayt": 2002
+  },
+  "makedonya legal tv": {
+   "dosya": "makedonya-legal-tv-ijncvg.xml.gz",
+   "kanal": 2,
+   "program": 118,
+   "bayt": 1708
+  },
+  "macaristan legal tv": {
+   "dosya": "macaristan-legal-tv-3udbsi.xml.gz",
+   "kanal": 5,
+   "program": 441,
+   "bayt": 9515
+  },
+  "sirbistan legal tv": {
+   "dosya": "sirbistan-legal-tv-j3e28o.xml.gz",
+   "kanal": 8,
+   "program": 501,
+   "bayt": 7139
+  },
+  "fildisi sahili legal tv": {
+   "dosya": "fildisi-sahili-legal-tv-gb34v5.xml.gz",
+   "kanal": 2,
+   "program": 55,
+   "bayt": 801
+  },
+  "litvanya legal tv": {
+   "dosya": "litvanya-legal-tv-vgs4ph.xml.gz",
+   "kanal": 3,
+   "program": 172,
+   "bayt": 2456
+  },
+  "nijerya legal tv": {
+   "dosya": "nijerya-legal-tv-lbdl45.xml.gz",
+   "kanal": 1,
+   "program": 106,
+   "bayt": 1098
+  },
+  "el salvador legal tv": {
+   "dosya": "el-salvador-legal-tv-whgg36.xml.gz",
+   "kanal": 1,
+   "program": 35,
+   "bayt": 601
+  },
+  "kosta rika legal tv": {
+   "dosya": "kosta-rika-legal-tv-ynowuw.xml.gz",
+   "kanal": 1,
+   "program": 35,
+   "bayt": 826
+  },
+  "paraguay legal tv": {
+   "dosya": "paraguay-legal-tv-bx6shv.xml.gz",
+   "kanal": 3,
+   "program": 98,
+   "bayt": 2128
+  },
+  "afganistan legal tv": {
+   "dosya": "afganistan-legal-tv-7r3g5d.xml.gz",
+   "kanal": 1,
+   "program": 35,
+   "bayt": 1162
+  },
+  "filipinler legal tv": {
+   "dosya": "filipinler-legal-tv-1se91.xml.gz",
+   "kanal": 3,
+   "program": 84,
+   "bayt": 1839
+  },
+  "eritre legal tv": {
+   "dosya": "eritre-legal-tv-iddjxa.xml.gz",
+   "kanal": 1,
+   "program": 83,
+   "bayt": 1300
+  },
+  "haiti legal tv": {
+   "dosya": "haiti-legal-tv-tayvk4.xml.gz",
+   "kanal": 1,
+   "program": 83,
+   "bayt": 1301
+  },
+  "guney afrika legal tv": {
+   "dosya": "guney-afrika-legal-tv-fpr3m3.xml.gz",
+   "kanal": 6,
+   "program": 283,
+   "bayt": 5245
+  },
+  "irlanda legal tv": {
+   "dosya": "irlanda-legal-tv-i9n5do.xml.gz",
+   "kanal": 1,
+   "program": 104,
+   "bayt": 2079
+  },
+  "malta legal tv": {
+   "dosya": "malta-legal-tv-jwjatg.xml.gz",
+   "kanal": 1,
+   "program": 95,
+   "bayt": 1411
+  },
+  "kolombiya legal tv": {
+   "dosya": "kolombiya-legal-tv-engac4.xml.gz",
+   "kanal": 1,
+   "program": 88,
+   "bayt": 1719
+  },
+  "letonya legal tv": {
+   "dosya": "letonya-legal-tv-aw6jvr.xml.gz",
+   "kanal": 3,
+   "program": 135,
+   "bayt": 1756
+  },
+  "peru legal tv": {
+   "dosya": "peru-legal-tv-25va1d.xml.gz",
+   "kanal": 2,
+   "program": 125,
+   "bayt": 2613
+  }
+ }
+}
