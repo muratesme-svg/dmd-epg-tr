@@ -1,12 +1,12 @@
 {
     "country":  "tr",
     "language":  "tr",
-    "generated":  "2026-12-06T11:47:02Z",
+    "generated":  "2026-12-07T06:42:33Z",
     "channels":  479,
-    "channelsWithPrograms":  193,
-    "programmes":  20516,
-    "sha256":  "1266f80946bf77e2a9ae73fe7c0e87c469900c7eed2dd66995ebce6889d089a1",
-    "bytesGz":  949177,
+    "channelsWithPrograms":  192,
+    "programmes":  19724,
+    "sha256":  "be38568c9118c24074dbe8a0f462d0fccd131ba90d26cdfc39c06ad9b9775593",
+    "bytesGz":  870712,
     "file":  "guide-tr.xml.gz",
     "source":  "yerel"
 }
