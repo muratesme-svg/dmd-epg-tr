@@ -62,11 +62,11 @@
     {
       "site": "melita.com",
       "merkeziYayinaDahil": false,
-      "merkeziYenidenDagitimIzni": "yazili_izin_gerekli",
-      "kisiselKullanim": "ozel_musteri",
+      "merkeziYenidenDagitimIzni": "yasak",
+      "kisiselKullanim": "ozel_ticari_olmayan",
       "kanit": {
         "url": "https://www.melita.com/terms/general/conditions-of-service/",
-        "alinti": "EPG dahil hizmet yalniz musterinin ozel kullanimi icindir; baska kullanim Melita'nin ozel onayina baglidir.",
+        "alinti": "3.1: Use of Melita's television service, EPG, the signal and Equipment/CPE is solely for the Customer's private and non-commercial use.",
         "tarih": "2026-12-14"
       }
     },
