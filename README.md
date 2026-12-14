@@ -107,3 +107,29 @@ yine de nihai veri kalitesi, iptv-org/epg'nin desteklediği kaynak
 sitelerin kendi rehber verisinin doğruluğuna bağlı. Bazı kanallar için
 veri eksik/gecikmeli olabilir; bu, elimizdeki en sağlam açık kaynaklı
 seçenek olmakla birlikte %100 garanti değildir.
+
+## Lisans kapısı (G043, 2026-12-14) — Sahibi: MURAT EŞME
+
+Bu depo herkese açık olduğu için buradan yayınlanan rehber **merkezi yeniden
+dağıtımdır**. Kaynak sitenin erişilebilir olması, `robots.txt` izni ya da
+iptv-org/epg aracının Unlicense olması veri için izin **değildir**.
+
+- `epg_izin/epg_merkezi_izin.json`: çekilen her site için merkezi dağıtım
+  izni kaydı. 2026-12-14 denetiminde hiçbir site için hak sahibi belgesi
+  bulunamadı: TV+, tvgids.nl ve tv24.se koşulları yeniden dağıtımı açıkça
+  yasaklıyor; diğerlerinde koşul okunamadı ya da belirtilmemiş.
+- `epg_izin/epg_merkezi_kapi.py`: iki iş akışı da çekimden **önce** ve
+  `git push`'tan hemen önce bu kapıyı çalıştırır. Bir site bile belgeli
+  izinsizse iş akışı durur (çıkış kodu 3); kapı varsayılan olarak kapalıdır.
+  Testler: `python3 -I epg_izin/epg_merkezi_kapi_test.py`.
+- Bir siteyi açmak için yalnız `merkeziYayinaDahil: true` ve
+  `merkeziYenidenDagitimIzni: "dogrulandi"` yetmez; hak sahibinin belgesi
+  (`merkeziIzinKaniti`: `belgeTuru` acik_lisans_metni | yazili_izin |
+  sozlesme, `https` `belgeUrl`, izin cümlesi `alinti`, `dogrulamaTarihi`)
+  zorunludur. Karar proje sahibinindir.
+- `epg-tr-vpn.yml` ile `epg-tr.yml` aynı adı taşıyan iki kopyadır; ikisi de
+  GitHub'da elle **devre dışı** (son başarılı çalışma 2026-10-16). Bugünkü
+  `dist/` yayını yerel bilgisayardaki hattan gelir (`"source": "yerel"`);
+  o hattın kapısı dmd-pro'daki `epg/epg_lisans_kapisi.js`'tir.
+
+Ayrıntı ve izin matrisi: dmd-pro `docs/G043_TESLIM_RAPORU.md`.

@@ -1,0 +1,129 @@
+{
+  "surum": "G043-1",
+  "guncelleme": "2026-12-14",
+  "sahibi": "MURAT EŞME",
+  "aciklama": "Merkezi (bu depodan herkese) EPG yayini icin site bazli yeniden dagitim izin kaydi. Bir site ancak merkeziYayinaDahil=true, merkeziYenidenDagitimIzni='dogrulandi' ve hak sahibinin belgesine dayanan merkeziIzinKaniti (belgeTuru: acik_lisans_metni|yazili_izin|sozlesme, https belgeUrl, alinti, dogrulamaTarihi) ile acilir. robots.txt, kamuya acik sayfa veya 'public' API adi izin degildir. 2026-12-14 denetiminde hicbir site icin merkezi izin kanitlanmadi; kapi kapali. Ayrinti: dmd-pro docs/G043_TESLIM_RAPORU.md.",
+  "siteler": [
+    {
+      "site": "digiturk.com.tr",
+      "merkeziYayinaDahil": false,
+      "merkeziYenidenDagitimIzni": "dogrulanmadi",
+      "kisiselKullanim": "dogrulanmadi",
+      "kanit": {
+        "url": "https://www.digiturk.com.tr/",
+        "alinti": "Kullanim kosullari bu denetimde okunamadi; izin belgesi yok.",
+        "tarih": "2026-12-14"
+      }
+    },
+    {
+      "site": "dsmart.com.tr",
+      "merkeziYayinaDahil": false,
+      "merkeziYenidenDagitimIzni": "dogrulanmadi",
+      "kisiselKullanim": "dogrulanmadi",
+      "kanit": {
+        "url": "https://www.dsmart.com.tr/robots.txt",
+        "alinti": "robots.txt tarama izni veriyor (ai-train=no); kullanim kosullari okunamadi, izin belgesi yok.",
+        "tarih": "2026-12-14"
+      }
+    },
+    {
+      "site": "turksatkablo.com.tr",
+      "merkeziYayinaDahil": false,
+      "merkeziYenidenDagitimIzni": "dogrulanmadi",
+      "kisiselKullanim": "dogrulanmadi",
+      "kanit": {
+        "url": "https://www.turksatkablo.com.tr/",
+        "alinti": "Kosullar ve robots.txt okunamadi; izin belgesi yok.",
+        "tarih": "2026-12-14"
+      }
+    },
+    {
+      "site": "tvplus.com.tr",
+      "merkeziYayinaDahil": false,
+      "merkeziYenidenDagitimIzni": "yasak",
+      "kisiselKullanim": "kisisel_ticari_olmayan_otomasyon_yasak",
+      "kanit": {
+        "url": "https://tvplus.com.tr/terms-of-use",
+        "alinti": "Icerik kopyalanamaz, cogaltilamaz, dagitilamaz; TV+ icin otomasyon araci kullanilamaz; yalniz kisisel ve ticari olmayan kullanim.",
+        "tarih": "2026-12-14"
+      }
+    },
+    {
+      "site": "ipko.tv",
+      "merkeziYayinaDahil": false,
+      "merkeziYenidenDagitimIzni": "dogrulanmadi",
+      "kisiselKullanim": "belirtilmemis",
+      "kanit": {
+        "url": "https://ipko.tv/",
+        "alinti": "Yeniden dagitim icin yayinlanmis kosul bulunamadi.",
+        "tarih": "2026-12-14"
+      }
+    },
+    {
+      "site": "melita.com",
+      "merkeziYayinaDahil": false,
+      "merkeziYenidenDagitimIzni": "yazili_izin_gerekli",
+      "kisiselKullanim": "ozel_musteri",
+      "kanit": {
+        "url": "https://www.melita.com/terms/general/conditions-of-service/",
+        "alinti": "EPG dahil hizmet yalniz musterinin ozel kullanimi icindir; baska kullanim Melita'nin ozel onayina baglidir.",
+        "tarih": "2026-12-14"
+      }
+    },
+    {
+      "site": "tv24.se",
+      "merkeziYayinaDahil": false,
+      "merkeziYenidenDagitimIzni": "yasak",
+      "kisiselKullanim": "kisisel",
+      "kanit": {
+        "url": "https://tv24.se/anvandarvillkor",
+        "alinti": "You must not: Reproduce, duplicate or copy material ... Redistribute content from The Service.",
+        "tarih": "2026-12-14"
+      }
+    },
+    {
+      "site": "tvgids.nl",
+      "merkeziYayinaDahil": false,
+      "merkeziYenidenDagitimIzni": "yasak",
+      "kisiselKullanim": "kisisel_ticari_olmayan",
+      "kanit": {
+        "url": "https://www.tvgids.nl/algemene-voorwaarden/",
+        "alinti": "Overneming, her publicatie, bewerking of toevoeging van de inhoud ... is niet toegestaan.",
+        "tarih": "2026-12-14"
+      }
+    },
+    {
+      "site": "webtv.delta.nl",
+      "merkeziYayinaDahil": false,
+      "merkeziYenidenDagitimIzni": "dogrulanmadi",
+      "kisiselKullanim": "belirtilmemis",
+      "kanit": {
+        "url": "https://webtv.delta.nl/",
+        "alinti": "Yeniden dagitim icin yayinlanmis kosul bulunamadi.",
+        "tarih": "2026-12-14"
+      }
+    },
+    {
+      "site": "ziggogo.tv",
+      "merkeziYayinaDahil": false,
+      "merkeziYenidenDagitimIzni": "dogrulanmadi",
+      "kisiselKullanim": "belirtilmemis",
+      "kanit": {
+        "url": "https://www.ziggogo.tv/",
+        "alinti": "Yeniden dagitim icin yayinlanmis kosul bulunamadi.",
+        "tarih": "2026-12-14"
+      }
+    },
+    {
+      "site": "tv.blue.ch",
+      "merkeziYayinaDahil": false,
+      "merkeziYenidenDagitimIzni": "dogrulanmadi",
+      "kisiselKullanim": "ozel",
+      "kanit": {
+        "url": "https://tv.blue.ch/",
+        "alinti": "Yalniz ozel kullanim; yeniden dagitim belirtilmemis.",
+        "tarih": "2026-12-14"
+      }
+    }
+  ]
+}

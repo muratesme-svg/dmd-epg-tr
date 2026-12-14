@@ -45,6 +45,8 @@ env:
   #   VPN'siz GitHub = 122 ,  Turkiye'den = 152
   # 130 ikisini net ayirir.
   ASGARI_KANAL: 130
+  # G043: cekilen siteler TEK yerde; lisans kapisi ayni listeyi denetler.
+  SITELER: digiturk.com.tr,dsmart.com.tr,turksatkablo.com.tr,tvplus.com.tr,ipko.tv,melita.com,tv24.se,tvgids.nl,webtv.delta.nl,ziggogo.tv,tv.blue.ch
 
 jobs:
   grab:
@@ -54,6 +56,16 @@ jobs:
     steps:
       - name: Bu depoyu checkout et
         uses: actions/checkout@v4
+
+      # ---------------------------------------------------------------------
+      # G043 LISANS KAPISI (Sahibi: MURAT ESME). Bu depo herkese acik; buradan
+      # yayinlanan rehber merkezi yeniden dagitimdir. Cekilen her site icin
+      # hak sahibinin belgesine dayanan izin epg_izin/epg_merkezi_izin.json'da
+      # yoksa is akisi BURADA durur: ne cekim ne yayin yapilir. 2026-12-14
+      # denetiminde hicbir site icin izin kanitlanmadi -> kapi KAPALI.
+      # ---------------------------------------------------------------------
+      - name: Lisans kapisi (G043) - izinsiz siteden cekim ve yayin yok
+        run: python3 epg_izin/epg_merkezi_kapi.py --kayit epg_izin/epg_merkezi_izin.json --siteler "${{ env.SITELER }}"
 
       # ---------------------------------------------------------------------
       # AdGuard oturumu. Onbellekte varsa geri yuklenir; yoksa asagidaki
@@ -249,7 +261,7 @@ jobs:
         working-directory: epg-src
         run: >
           npm run grab --
-          --sites=digiturk.com.tr,dsmart.com.tr,turksatkablo.com.tr,tvplus.com.tr,ipko.tv,melita.com,tv24.se,tvgids.nl,webtv.delta.nl,ziggogo.tv,tv.blue.ch
+          --sites=${{ env.SITELER }}
           --lang=tr
           --days=3
           --maxConnections=5
@@ -306,6 +318,9 @@ jobs:
           EOF
           echo "Son guncelleme (UTC): $ZAMAN" > dist/last-updated.txt
           cat dist/manifest-tr.json
+
+      - name: Lisans kapisi (G043) - yayindan hemen once yeniden denetim
+        run: python3 epg_izin/epg_merkezi_kapi.py --kayit epg_izin/epg_merkezi_izin.json --siteler "${{ env.SITELER }}"
 
       - name: Degisiklikleri commit'le ve gonder
         run: |
