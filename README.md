@@ -116,7 +116,7 @@ iptv-org/epg aracının Unlicense olması veri için izin **değildir**.
 
 - `epg_izin/epg_merkezi_izin.json`: çekilen her site için merkezi dağıtım
   izni kaydı. 2026-12-14 denetiminde hiçbir site için hak sahibi belgesi
-  bulunamadı: TV+, tvgids.nl ve tv24.se koşulları yeniden dağıtımı açıkça
+  bulunamadı: TV+, tvgids.nl, tv24.se ve Melita koşulları yeniden dağıtımı
   yasaklıyor; diğerlerinde koşul okunamadı ya da belirtilmemiş.
 - `epg_izin/epg_merkezi_kapi.py`: iki iş akışı da çekimden **önce** ve
   `git push`'tan hemen önce bu kapıyı çalıştırır. Bir site bile belgeli
